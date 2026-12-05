@@ -73,7 +73,7 @@ jobs:
       run: bun install
     - name: Start the docs
       run: bun pm2 start 'PORT=3030 bun dev' --name docs
-    - uses: actions/setup-node@v4
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
 
     # Setup Anvil for local testing
     - name: Run anvil-zksync
