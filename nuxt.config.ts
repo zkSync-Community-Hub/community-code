@@ -1,7 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   extends: [['@matterlabs/docs-nuxt-template']],
-  modules: ['nuxt-gtag'],
   site: {
     name: 'Community Code',
     url: process.env.NUXT_SITE_ENV === 'production' ? 'https://code.zksync.io' : 'https://staging-code.zksync.io',
@@ -79,12 +78,4 @@ export default defineNuxtConfig({
       ],
     },
   },
-  $production:
-    process.env.NUXT_SITE_ENV === 'production'
-      ? {
-          gtag: {
-            id: 'G-QHP3K0NN1M',
-          },
-        }
-      : { gtag: { enabled: false } },
 });
